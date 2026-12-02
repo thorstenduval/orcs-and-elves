@@ -1,0 +1,127 @@
+/***** BODY *****/
+.body 
+{ font-size: 9pt;  color:#999966;  font-weight:normal; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:none; line-height:14pt; }
+
+.body h2
+{ font-size: 18pt;  color:#999966;  font-weight:bold; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:none; line-height:14pt; }
+
+.body h4
+{ font-size: 16pt;  color:#999966;  font-weight:normal; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:none; line-height:16pt; }
+
+.body a, .body a:visited
+{ font-size: 9pt;  color:#fff0ba;  font-weight:normal; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:none; line-height:14pt; }
+
+.body a:hover
+{ font-size: 9pt;  color:#fff0ba;  font-weight:normal; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:underline; line-height:14pt; }
+
+
+/***** NAVIGATION *****/
+.nav_selected
+{ font-size: 11pt;  color:#dab76d;  font-weight:normal; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:none; line-height:14pt; }
+
+.nav_selected a, .nav_selected a:visited
+{ font-size: 11pt;  color:#dab76d;  font-weight:normal; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:none; line-height:14pt; }
+
+.nav_selected a:hover
+{ font-size: 11pt;  color:#dab76d;  font-weight:normal; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:none; line-height:14pt; }
+
+.nav, .nav a, .nav a:visited
+{ font-size: 11pt;  color:#767552;  font-weight:normal; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:none; line-height:14pt; }
+
+.nav a:hover
+{ font-size: 11pt;  color:#767552;  font-weight:normal; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:none; line-height:14pt; }
+
+/** Top navigation **/
+.nav_top_guide
+{ font-size: 10pt;  color:#666633;  font-weight:normal; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:none; line-height:14pt; }
+
+.nav_top_guide a, .nav_top_guide a:visited
+{ font-size: 10pt;  color:#767552;  font-weight:normal; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:none; line-height:14pt; }
+
+.nav_top_guide a:hover
+{ font-size: 10pt;  color:#767552;  font-weight:normal; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:underline; line-height:14pt; }
+
+.nav_top_guide_sel a, .nav_top_guide_sel a:visited
+{ font-size: 10pt;  color:#dab76d;  font-weight:normal; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:none; line-height:14pt; }
+
+.nav_top_guide_sel a:hover
+{ font-size: 10pt;  color:#dab76d;  font-weight:normal; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:underline; line-height:14pt; }
+
+
+/** Bottom navigation for images and storybook **/
+.nav_bottom
+{ font-size: 9pt;  color:#dab76d;  font-weight:normal; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:none; line-height:14pt; }
+
+.nav_bottom a, .nav_bottom a:visited
+{ font-size: 9pt;  color:#767552;  font-weight:normal; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:underline; line-height:14pt; }
+
+/** top navigation for games **/
+.nav_top
+{ font-size: 10pt;  color:#666633;  font-weight:normal; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:none; line-height:14pt; }
+
+.nav_top a, .nav_top a:visited
+{ font-size: 14pt;  color:#767552;  font-weight:normal; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:none; line-height:14pt; }
+
+.nav_top a:hover
+{ font-size: 14pt;  color:#767552;  font-weight:normal; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:underline; line-height:14pt; }
+
+.nav_top_sel a, .nav_top_sel a:visited
+{ font-size: 14pt;  color:#b9ba85;  font-weight:normal; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:none; line-height:14pt; }
+
+.nav_top_sel a:hover
+{ font-size: 14pt;  color:#b9ba85;  font-weight:normal; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:underline; line-height:14pt; }
+
+/** Nav guide items */
+.nav_guide_items
+{ font-size: 11pt;  color:#b9ba85;  font-weight:bold; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:none; line-height:14pt; }
+
+
+/***** NEWS *****/
+.news_date
+{ font-size: 10pt;  color:#b9ba85;  font-weight:bold; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:none; line-height:14pt; }
+
+.news_title
+{ font-size: 12pt;  color:#666633;  font-weight:bold; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:none; line-height:14pt; }
+
+/***** OTHER *****/
+.caption
+{ font-size: 13pt;  color:#999966;  font-weight:normal; font-family:Palatino Linotype,serif,verdana,Arial,sans-serif;  text-decoration:none; line-height:14pt; }
+
+.borderimg
+{ border-color:#999966; }
+
+.imagegal:hover
+{ border-style: solid; border-width: 1px; border-color: #999966; }
+
+.imagegal
+{ border-style: solid; border-width: 1px; border-color: #000000; }
+
+.storybody
+{ font-size: 9pt;  color:#000000;  font-weight:normal; font-family:Palatino Linotype,serif;  text-decoration:none; line-height:12pt; }
+
+ul {
+	list-style: none;
+	margin-left: 0;
+	padding-left: 1em;
+	text-indent: -1em;
+}
+
+
+/***** DOWNLOAD ROWS (games.html) *****/
+.dl { display:flex; align-items:center; gap:10px; width:350px; margin:0 0 18px 0; }
+.dl-ico { width:48px; height:48px; flex:none; image-rendering:pixelated; border:1px solid #666633; background:#000; padding:2px; }
+.dl-name { width:78px; flex:none; font:bold 13pt Palatino Linotype,serif,verdana,Arial,sans-serif; color:#fff0ba; line-height:15pt; border-bottom:1px solid #666633; padding-bottom:2px; }
+.dl-name small { display:block; white-space:nowrap; font:normal 7.5pt Palatino Linotype,serif,verdana,Arial,sans-serif; color:#999966; line-height:10pt; }
+.body a.dl-btn, .body a.dl-btn:visited { flex:1; display:block; text-align:center; padding:6px 4px; border:3px double #6b5a2a; background:#0d0905; color:#dab76d; font:normal 11pt Palatino Linotype,serif,verdana,Arial,sans-serif; font-variant:small-caps; letter-spacing:1px; line-height:14pt; white-space:nowrap; }
+.body a.dl-btn:hover { color:#fff0ba; border-color:#dab76d; background:#1a1309; text-decoration:none; }
+.dl-os { flex:none; display:flex; gap:7px; align-items:center; }
+.dl-os svg { width:18px; height:18px; fill:#dab76d; }
+.dl-os .off { opacity:.28; }
+.dl-rule { width:330px; height:22px; margin:12px auto 10px auto; background:url(images/general_headerlines.jpg) center top no-repeat; }
+.dl-head { width:330px; text-align:center; margin:0 auto 18px auto; font:italic 9pt Palatino Linotype,serif,verdana,Arial,sans-serif; color:#999966; line-height:14pt; }
+.dl-card { position:relative; display:block; width:350px; height:150px; margin:4px 0 6px 0; background:url(images/gallery/ds_078.png) center/cover no-repeat; border:1px solid #3d3519; overflow:hidden; }
+.dl-card:before { content:''; position:absolute; left:0; top:0; right:0; bottom:0; background:rgba(0,0,0,.6); transition:background .25s; }
+.dl-card:hover:before { background:rgba(0,0,0,.4); }
+.dl-card span { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:190px; padding:12px 6px; text-align:center; background:rgba(13,9,5,.9); border:3px double #6b5a2a; color:#dab76d; font:normal 13pt Palatino Linotype,serif,verdana,Arial,sans-serif; font-variant:small-caps; letter-spacing:1px; line-height:16pt; white-space:nowrap; }
+.dl-card span small { display:block; font:italic 8pt Palatino Linotype,serif,verdana,Arial,sans-serif; letter-spacing:0; color:#999966; line-height:11pt; margin-top:3px; font-variant:normal; }
+.dl-card:hover span { border-color:#dab76d; color:#fff0ba; }
